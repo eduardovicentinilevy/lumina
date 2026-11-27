@@ -1,0 +1,107 @@
+/* Todo o destaque deriva de --accent-h; --accent-2 é o complementar (+150°) usado nos gráficos. */
+
+:root {
+  color-scheme: dark;
+
+  --accent-h: 190;
+  --accent-s: 90%;
+  --accent-l: 60%;
+
+  --bg: #06080d;
+  --bg-grid: rgba(148, 163, 184, 0.055);
+  --surface: #0c1119;
+  --surface-2: #111824;
+  --surface-3: #172030;
+  --surface-hover: #141c2a;
+  --border: rgba(148, 163, 184, 0.11);
+  --border-strong: rgba(148, 163, 184, 0.2);
+
+  --text: #e7ecf4;
+  --text-muted: #8d98ab;
+  --text-subtle: #5f6a7e;
+
+  --accent: hsl(var(--accent-h) var(--accent-s) var(--accent-l));
+  --accent-strong: hsl(var(--accent-h) var(--accent-s) calc(var(--accent-l) + 8%));
+  --accent-text: hsl(var(--accent-h) var(--accent-s) 72%);
+  --accent-soft: hsl(var(--accent-h) var(--accent-s) var(--accent-l) / 0.12);
+  --accent-border: hsl(var(--accent-h) var(--accent-s) var(--accent-l) / 0.38);
+  --accent-glow: hsl(var(--accent-h) var(--accent-s) var(--accent-l) / 0.32);
+  --accent-contrast: #03080c;
+  --accent-2: hsl(calc(var(--accent-h) + 150) 82% 66%);
+  --chart-muted: rgba(148, 163, 184, 0.22);
+
+  --positive: #34d399;
+  --positive-soft: rgba(52, 211, 153, 0.12);
+  --warning: #fbbf24;
+  --warning-soft: rgba(251, 191, 36, 0.12);
+  --negative: #f87171;
+  --negative-soft: rgba(248, 113, 113, 0.12);
+
+  --shadow: 0 1px 0 rgba(255, 255, 255, 0.03) inset, 0 16px 40px rgba(0, 0, 0, 0.35);
+  --shadow-pop: 0 24px 60px rgba(0, 0, 0, 0.55);
+  --overlay: rgba(2, 4, 8, 0.66);
+
+  --radius: 14px;
+  --radius-sm: 10px;
+  --radius-xs: 7px;
+
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --text-base: 14px;
+  --pad-card: 22px;
+  --pad-panel-x: 22px;
+  --row-py: 13px;
+  --control-h: 38px;
+  --gap: 20px;
+  --gap-lg: 32px;
+
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --accent-l: 42%;
+
+  --bg: #f4f6fa;
+  --bg-grid: rgba(15, 23, 42, 0.05);
+  --surface: #ffffff;
+  --surface-2: #f3f5f9;
+  --surface-3: #e9edf4;
+  --surface-hover: #f0f3f8;
+  --border: rgba(15, 23, 42, 0.09);
+  --border-strong: rgba(15, 23, 42, 0.16);
+
+  --text: #0b1220;
+  --text-muted: #536079;
+  --text-subtle: #8591a5;
+
+  --accent-text: hsl(var(--accent-h) var(--accent-s) 32%);
+  --accent-glow: hsl(var(--accent-h) var(--accent-s) var(--accent-l) / 0.22);
+  --accent-contrast: #ffffff;
+  --accent-2: hsl(calc(var(--accent-h) + 150) 72% 46%);
+  --chart-muted: rgba(15, 23, 42, 0.12);
+
+  --positive: #047857;
+  --positive-soft: rgba(5, 150, 105, 0.1);
+  --warning: #b45309;
+  --warning-soft: rgba(217, 119, 6, 0.1);
+  --negative: #dc2626;
+  --negative-soft: rgba(220, 38, 38, 0.08);
+
+  --shadow: 0 1px 2px rgba(15, 23, 42, 0.05), 0 10px 30px rgba(15, 23, 42, 0.06);
+  --shadow-pop: 0 24px 60px rgba(15, 23, 42, 0.18);
+  --overlay: rgba(15, 23, 42, 0.35);
+}
+
+:root[data-density="compact"] {
+  --text-base: 13px;
+  --pad-card: 16px;
+  --pad-panel-x: 16px;
+  --row-py: 8px;
+  --control-h: 32px;
+  --gap: 14px;
+  --gap-lg: 22px;
+}
